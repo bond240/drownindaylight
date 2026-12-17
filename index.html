@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drown in Daylight | Coming soon</title>
+<meta name="description" content="Website coming soon. The new album Love &amp; Scars is out now.">
+<meta property="og:title" content="Drown in Daylight">
+<meta property="og:description" content="Website coming soon. The new album Love &amp; Scars is out now.">
+<meta name="theme-color" content="#050506">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23050506'/%3E%3Cpath d='M11 3 8 29l2 0zM3 7l17 2 6 7-2 0-5-5zM26 15l-8 10L5 29l12-6z' fill='%23eceae6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Cinzel:wght@400&display=swap">
+<style>
+:root{color-scheme:dark;--black:#050506;--bone:#eceae6;--blood:#a80f24;--gut:max(5vw,18px)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--black);color:var(--bone);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,p{margin:0}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid #ff4a58;outline-offset:4px}
+main{position:relative;display:flex;flex-direction:column;min-height:min(100svh,64vw);overflow:hidden}
+main::after{content:"";position:absolute;inset:auto 0 0;height:12%;background:linear-gradient(transparent,var(--black));pointer-events:none}
+.scene{position:absolute;inset:0;display:flex;justify-content:flex-end}
+.scene img{height:100%;width:auto;max-width:none}
+.ground{flex:none;margin-right:-1px}
+.art{flex:none;height:100%}
+.art:focus-visible{outline-offset:-6px}
+.front{position:relative;z-index:1;pointer-events:none;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:24px var(--gut)}
+h1{width:min(50vw,820px);margin-left:-2vw;filter:drop-shadow(0 0 14px #000)}
+h1 img{width:100%;height:auto}
+.soon{margin-top:clamp(12px,3vh,32px);font:400 clamp(24px,3vw,44px)/1.2 Cinzel,"Trajan Pro",Georgia,serif;letter-spacing:.14em;text-transform:uppercase;text-shadow:0 0 14px #000}
+.out{margin:10px 0 22px;font-size:clamp(18px,1.6vw,23px);text-shadow:0 0 14px #000}
+.btns{pointer-events:auto;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;background:var(--blood);color:#fff;font-weight:600;text-decoration:none;transition:background .15s,color .15s}
+.btn:hover{background:#cb1830}
+.btn.alt{background:#050506a6;box-shadow:inset 0 0 0 1.5px var(--bone);color:var(--bone)}
+.btn.alt:hover{background:var(--bone);color:var(--black)}
+@media(max-width:760px),(max-aspect-ratio:1/1){
+  main{min-height:100svh}
+  main::after,.ground{display:none}
+  .front{display:contents}
+  h1{position:relative;z-index:1;order:1;width:min(92vw,560px);margin:20px auto 0;pointer-events:none}
+  .scene{position:static;order:2;flex:1;align-items:center;justify-content:center;margin-top:-13vw}
+  .art{height:auto;width:min(100%,680px)}
+  .scene img{width:100%;height:auto;-webkit-mask:linear-gradient(transparent,#000 24% 86%,transparent);mask:linear-gradient(transparent,#000 24% 86%,transparent)}
+  .foot{position:relative;z-index:1;order:3;padding:0 var(--gut) 36px;text-align:center}
+  .soon{margin:0}
+  .out{margin:6px 0 18px}
+  .btns{justify-content:center}
+}
+@media(min-width:680px) and (max-aspect-ratio:1/1){
+  .scene img{-webkit-mask:linear-gradient(transparent,#000 24% 86%,transparent),linear-gradient(90deg,transparent,#000 18% 82%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(transparent,#000 24% 86%,transparent) intersect,linear-gradient(90deg,transparent,#000 18% 82%,transparent)}
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="scene">
+    <img class="ground" src="images/love-and-scars-ground.webp" width="1300" height="1246" alt="">
+    <a class="art" href="https://open.spotify.com/album/4oluWUMfy2tiN4e3XOlU1j" target="_blank" rel="noopener"><img src="images/love-and-scars.webp" width="1246" height="1246" alt="Love &amp; Scars album cover. Listen on Spotify"></a>
+  </div>
+  <div class="front">
+    <h1><img src="images/logo.webp" width="908" height="546" alt="Drown in Daylight"></h1>
+    <div class="foot">
+      <p class="soon">Coming soon</p>
+      <p class="out">The new album <em>Love &amp; Scars</em> is out now</p>
+      <div class="btns"><a class="btn" href="https://open.spotify.com/album/4oluWUMfy2tiN4e3XOlU1j" target="_blank" rel="noopener">Listen on Spotify</a><a class="btn alt" href="https://music.apple.com/us/album/love-scars/6800680273" target="_blank" rel="noopener">Apple Music</a></div>
+    </div>
+  </div>
+</main>
+</body>
+</html>
